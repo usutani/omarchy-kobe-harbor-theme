@@ -37,8 +37,9 @@ cp ~/.config/omarchy/themes/kobe-harbor/extras/lazyvim.lua ~/.config/nvim/lua/pl
 
 Then restart Neovim.
 
-- This lets Neovim run Lua from this theme, including future updates to it. The two files
-  are [`extras/lazyvim.lua`](extras/lazyvim.lua) and [`colors/kobe-harbor.lua`](colors/kobe-harbor.lua).
+- This lets Neovim run Lua from this theme, including future updates to it. The files
+  that switch it on and define the colors are [`extras/lazyvim.lua`](extras/lazyvim.lua) and
+  [`colors/kobe-harbor.lua`](colors/kobe-harbor.lua); the status line colors are in `lua/`.
 - It only applies while Kobe Harbor is the active theme; other themes keep their own colors.
 - It is written for the LazyVim setup that ships with Omarchy.
 - To undo it, delete `~/.config/nvim/lua/plugins/kobe-harbor.lua`.

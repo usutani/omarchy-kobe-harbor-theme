@@ -25,6 +25,11 @@ return {
         callback = vim.schedule_wrap(function()
           if active() then
             vim.cmd.colorscheme("kobe-harbor")
+            -- Put back the transparent background that Omarchy's setup applies
+            local transparency = vim.fn.stdpath("config") .. "/plugin/after/transparency.lua"
+            if vim.fn.filereadable(transparency) == 1 then
+              vim.cmd.source(transparency)
+            end
           end
         end),
       })
