@@ -71,8 +71,10 @@ Those wider than 3840 px were scaled down. No other changes were made.
 | `backgrounds/2-mount-maya.jpg` | [Mount Maya beside Kobe](https://commons.wikimedia.org/wiki/File:Mount_Maya_beside_Kobe.jpg) | Benlisquare | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `backgrounds/3-meriken-park.jpg` | [Kobe Meriken Park (daytime)](https://commons.wikimedia.org/wiki/File:Kobe_Meriken_Park_(daytime).JPG) | Mocchy | Public domain |
 | `backgrounds/4-kobe-airport.jpg` | [Kobe Airport viewed from Mount Maya](https://commons.wikimedia.org/wiki/File:Kobe_Airport_viewed_from_Mount_Maya.jpg) | Benlisquare | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `backgrounds/5-akashi-kaikyo-bridge.jpg` | [Akashi kaikyo bridge](https://commons.wikimedia.org/wiki/File:Akashi_kaikyo_bridge.jpg) | VKaeru | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 
-The resized versions of the CC BY-SA 4.0 photographs are shared under the same license.
+The re-encoded versions of the CC BY-SA photographs are shared under the same license as
+each original.
 
 ### Code and colors
 
