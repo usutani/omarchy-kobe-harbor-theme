@@ -39,6 +39,15 @@ Then restart Neovim.
 
 ![Neovim with the Light Modern colorscheme enabled](extras/lazyvim.png)
 
+If `cp` says the file does not exist, the theme was probably installed by name from the
+Theme Marketplace plugin, which only downloads colors and wallpapers. Switch to another
+theme, then remove this one and install it by its address:
+
+```bash
+omarchy theme remove kobe-harbor
+omarchy theme install https://github.com/usutani/omarchy-kobe-harbor-theme.git
+```
+
 - This lets Neovim run Lua from this theme, including future updates to it. The files
   that switch it on and define the colors are [`extras/lazyvim.lua`](extras/lazyvim.lua) and
   [`colors/kobe-harbor.lua`](colors/kobe-harbor.lua); the status line colors are in `lua/`.
@@ -46,7 +55,28 @@ Then restart Neovim.
 - It is written for the LazyVim setup that ships with Omarchy.
 - To undo it, delete `~/.config/nvim/lua/plugins/kobe-harbor.lua`.
 
-## License
+## License and credits
 
-Code and configuration: [MIT](LICENSE). The photographs have their own licenses, see
-[CREDITS.md](CREDITS.md).
+Code and configuration are under the [MIT License](LICENSE). It does not cover the
+photographs, which have their own licenses.
+
+### Photographs
+
+All photographs come from Wikimedia Commons and were re-encoded as JPEG.
+Those wider than 3840 px were scaled down. No other changes were made.
+
+| File | Title | Author | License |
+|---|---|---|---|
+| `backgrounds/1-port-tower.jpg` | [20190901 Kobe harbor-1](https://commons.wikimedia.org/wiki/File:20190901_Kobe_harbor-1.jpg) | Balon Greyjoy | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `backgrounds/2-mount-maya.jpg` | [Mount Maya beside Kobe](https://commons.wikimedia.org/wiki/File:Mount_Maya_beside_Kobe.jpg) | Benlisquare | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `backgrounds/3-meriken-park.jpg` | [Kobe Meriken Park (daytime)](https://commons.wikimedia.org/wiki/File:Kobe_Meriken_Park_(daytime).JPG) | Mocchy | Public domain |
+| `backgrounds/4-kobe-airport.jpg` | [Kobe Airport viewed from Mount Maya](https://commons.wikimedia.org/wiki/File:Kobe_Airport_viewed_from_Mount_Maya.jpg) | Benlisquare | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+
+The resized versions of the CC BY-SA 4.0 photographs are shared under the same license.
+
+### Code and colors
+
+- The colors in `colors/kobe-harbor.lua` are taken from Visual Studio Code's "Light Modern"
+  theme, Copyright (c) Microsoft Corporation, [MIT License](https://github.com/microsoft/vscode/blob/main/LICENSE.txt).
+- `preview.png` and `extras/lazyvim.png` show source code from [Campfire](https://github.com/basecamp/once-campfire),
+  Copyright (c) 37signals, LLC, [MIT License](https://github.com/basecamp/once-campfire/blob/main/MIT-LICENSE).

@@ -19,12 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Exception: the photographs under `backgrounds/` are not covered by the MIT
-License above. See `CREDITS.md` for the author and license of each one.
-
-The syntax and workbench colors in `colors/kobe-harbor.lua` are taken from
-Visual Studio Code's "Light Modern" theme, Copyright (c) Microsoft
-Corporation, MIT License.
