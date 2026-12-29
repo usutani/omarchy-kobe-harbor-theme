@@ -11,3 +11,8 @@ Those wider than 3840 px were scaled down. No other changes were made.
 | `4-kobe-airport.jpg` | [Kobe Airport viewed from Mount Maya](https://commons.wikimedia.org/wiki/File:Kobe_Airport_viewed_from_Mount_Maya.jpg) | Benlisquare | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
 The resized versions of the CC BY-SA 4.0 photographs are shared under the same license.
+
+# Preview credits
+
+`preview.png` and `extras/lazyvim.png` show source code from [Campfire](https://github.com/basecamp/once-campfire),
+Copyright (c) 37signals, LLC, [MIT License](https://github.com/basecamp/once-campfire/blob/main/MIT-LICENSE).

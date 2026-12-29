@@ -4,7 +4,7 @@ A light [Omarchy](https://omarchy.org) theme inspired by the port city of Kobe, 
 white harbor architecture, port blue, the red of Kobe Port Tower and the green of the
 Rokko mountains.
 
-![Kobe Port Tower seen from the harbor](backgrounds/1-port-tower.jpg)
+![Kobe Harbor with Neovim, a terminal and btop open](preview.png)
 
 ## Install
 
@@ -36,6 +36,8 @@ cp ~/.config/omarchy/themes/kobe-harbor/extras/lazyvim.lua ~/.config/nvim/lua/pl
 ```
 
 Then restart Neovim.
+
+![Neovim with the Light Modern colorscheme enabled](extras/lazyvim.png)
 
 - This lets Neovim run Lua from this theme, including future updates to it. The files
   that switch it on and define the colors are [`extras/lazyvim.lua`](extras/lazyvim.lua) and
